@@ -1,5 +1,7 @@
 ### EX9 Preprocessing on Twitter Data using Rapidminer
-### DATE: 
+### NAME: Mohanaprabha D
+### REG NO: 212225040254
+### DATE: 07.12.2026
 ### AIM: To implement preprocessing technique on Twitter Data using Rapidminer
 ### Description: 
 <div align = "justify">
@@ -26,5 +28,11 @@ for this purpose.
 
 
 ### Output:
+<img width="780" height="541" alt="Screenshot 2026-12-07 133416" src="https://github.com/user-attachments/assets/fca6280a-65b6-4633-8eb7-6d3c07156102" />
+
+<img width="772" height="542" alt="Screenshot 2026-12-07 133434" src="https://github.com/user-attachments/assets/9033705f-3ff6-45da-af42-eb8a4a7581ce" />
+
+<img width="910" height="545" alt="Screenshot 2026-12-07 133456" src="https://github.com/user-attachments/assets/dcbf05a2-bd83-4fb1-97ac-ae24f0dba394" />
 
 ### Result:
+Thus, the preprocessing of Twitter data was successfully implemented using RapidMiner. The raw Twitter data was cleaned and transformed through tokenization, case transformation, token filtering, stopword removal, and stemming. The processed data was obtained successfully for further text mining and analysis.
