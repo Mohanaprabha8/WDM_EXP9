@@ -28,11 +28,12 @@ for this purpose.
 
 
 ### Output:
-<img width="780" height="541" alt="Screenshot 2026-12-07 133416" src="https://github.com/user-attachments/assets/fca6280a-65b6-4633-8eb7-6d3c07156102" />
+<img width="1248" height="696" alt="Screenshot 2026-12-07 142846" src="https://github.com/user-attachments/assets/9a57569d-271b-4ac1-a409-be84302385b5" />
 
-<img width="772" height="542" alt="Screenshot 2026-12-07 133434" src="https://github.com/user-attachments/assets/9033705f-3ff6-45da-af42-eb8a4a7581ce" />
+<img width="1247" height="701" alt="Screenshot 2026-12-07 142902" src="https://github.com/user-attachments/assets/73b5f687-c55c-483b-b038-4034e0983fd8" />
 
-<img width="910" height="545" alt="Screenshot 2026-12-07 133456" src="https://github.com/user-attachments/assets/dcbf05a2-bd83-4fb1-97ac-ae24f0dba394" />
+<img width="1090" height="697" alt="Screenshot 2026-12-07 142925" src="https://github.com/user-attachments/assets/268afa1a-71ca-4de6-8277-7ed48c1948b7" />
+
 
 ### Result:
 Thus, the preprocessing of Twitter data was successfully implemented using RapidMiner. The raw Twitter data was cleaned and transformed through tokenization, case transformation, token filtering, stopword removal, and stemming. The processed data was obtained successfully for further text mining and analysis.
